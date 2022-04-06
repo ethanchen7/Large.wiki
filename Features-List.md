@@ -30,6 +30,8 @@ Express/JS Clone Project - Group 3
 
 # 4. Comments
 - Only logged in users can comment on stories
+- Users can edit their own comments
+- Users can delete their own comments
 
 # 5. Tags
 - Each story has one tag
