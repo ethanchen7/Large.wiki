@@ -6,7 +6,7 @@
 - As a not-logged in user, display any recent stories.
 
 Acceptance Criteria:
-- The Story Feed should display stories relevant to the user.
+- The Story Feed should display stories relevant to the user (determined by relevant tags).
 - The list of stories should be easy to read and tell apart from one another. (spacing, font, formatting)
 - Each story should include a link to that story's single resource page (/user/:storyname)
 
@@ -71,6 +71,7 @@ Acceptance Criteria
 
 Acceptance Criteria
 - When I click on the comment icon, a side window should appear with the comments, so that I can scroll and read.
+- Comments should display the author of the comment, and the time it was posted.
 - I should be able to toggle the window to close it.
 
 ## Create
@@ -97,3 +98,22 @@ Acceptance Criteria
 Acceptance Criteria
 - In each of my comments, there should be a toggle that allows me to delete the comment.
 - Upon clicking the delete comment, there should be a confirm delete option or cancel.
+- Upon clicking confirm comment, the comment should be deleted, and an alert notification should appear notifying me of successful deletion.
+
+# Tags
+
+## Read
+
+- As a logged in user, I should be able to see the tag that each story is assigned.
+
+Acceptance Criteria
+- Before you click the story, the tag should be shown in the story container under the preview.
+
+
+## Create
+
+- As a logged in user, I should be able to create tags to assign the stories that I create.
+
+Acceptance Criteria
+- When I am publishing a story, there should be an option to assign the story to a tag of which I type.
+- When successfully published, the story can be previewed with the tag. 
