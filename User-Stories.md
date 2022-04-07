@@ -44,3 +44,56 @@ Acceptance Criteria
 - Perform a check to ensure that the user is deleting their own story.
 - After clicking delete, perform a check to confirm if they would like to delete or cancel.
 - Upon successful deletion, notify the user with a fixed banner that times out after 5 seconds.
+
+# Claps
+
+## Read
+
+- As any user (logged in or not-logged in), I want to be able to see the number of claps on each story.
+
+Acceptance Criteria
+- There should be a clap icon on each story, with a number indicating the total claps to the right of the icon.
+
+## Create
+
+- As a logged-in user, I want to be able to clap stories that I like, so that I can show my support and enthusiasm for this story.
+
+Acceptance Criteria
+- Each story has up to 50 claps per user. I should be able to clap 50 times.
+- Clap icon should turn black when clicked. 
+- There should be a +x amount of claps animation bubble that appears when clap is clicked.
+
+# Comments
+
+## Read
+
+- As a logged in user, I want to be able to read comments on any story.
+
+Acceptance Criteria
+- When I click on the comment icon, a side window should appear with the comments, so that I can scroll and read.
+- I should be able to toggle the window to close it.
+
+## Create
+
+- As a logged in user, I want to be able to create comments on any story.
+
+Acceptance Criteria
+- At the top of the side window, there should be a textbox with a placeholder that says "What are your thoughts?". This textbox should allow me to post my comment.
+- When I submit my comment, it should show up at the top of the comments.
+
+## Update
+
+- As a logged in user, I should be to edit comments that belong to me on any story.
+
+Acceptance Criteria
+- In each of my comments, there should be a toggle that allows me to edit the comment.
+- Upon clicking the edit, a textbox should appear allowing me to make changes, and a button that allows me to "Cancel".
+- When submitting the changes, the comment should show the updated comment.
+
+## Delete 
+
+- As a logged in user, I should be able to delete comments that belong to me on any story.
+
+Acceptance Criteria
+- In each of my comments, there should be a toggle that allows me to delete the comment.
+- Upon clicking the delete comment, there should be a confirm delete option or cancel.
