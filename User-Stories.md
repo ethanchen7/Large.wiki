@@ -117,3 +117,31 @@ Acceptance Criteria
 Acceptance Criteria
 - When I am publishing a story, there should be an option to assign the story to a tag of which I type.
 - When successfully published, the story can be previewed with the tag. 
+
+# Follows
+
+## Read 
+
+- As any user, I can see how many followers someone has. 
+- As any user, I can see which users follow any user.
+
+Acceptance Criteria
+- When I click on any story, I should be able to see the user, along with the number of followers they have.
+- When I click on the number of followers, I should be able to see who follows them.
+
+## Create
+
+- As a logged in user, I can follow other users.
+- Other logged in users can follow me.
+
+Acceptance Criteria
+- There should be a follow button on the content bar that allows me to follow that user.
+
+## Delete
+
+- As a logged in user, I can unfollow a user.
+
+Acceptance Criteria
+- Users that I already follow should show an unfollow button. 
+- When I click "unfollow", the button should toggle back to "Follow".
+- The user should be removed from my following list.
