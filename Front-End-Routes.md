@@ -1,9 +1,9 @@
 # Sidebar
 A sidebar is going to be displayed on all pages of our app, EXCEPT the splash page.
-* GET /
-* GET /my-stories
-* GET /my-stories/new
-* GET /user/:id(\\d+)
+* **`GET /`**
+* GET **`/my-stories`**
+* GET **`/my-stories/new`**
+* GET **`/user/:id(\\d+)`**
  
 # **Route /**
 This page displays a splash page, if not logged in. If logged then your feed displays.
