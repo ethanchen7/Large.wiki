@@ -3,6 +3,9 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
+| firstName   | varchar(50)    | not null |
+| lastName    | varchar(50)    | not null |
+| userName    | varchar(50)    | unique, not null |
 | email       | email     | unique, not null |
 | password    | password  | not null |
 | bio         | varchar(255) |  |
