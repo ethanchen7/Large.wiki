@@ -2,6 +2,13 @@ API Routes
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## Users
+* API route to create a user.
+- **`POST /users`**
+
+* API route to log in a user.
+- **`POST /token`**
+
 ## Stories
 * A logged in user can read their own stories.
 - **`GET /my-stories`**
