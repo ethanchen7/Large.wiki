@@ -5,7 +5,7 @@ A sidebar is going to be displayed on all pages of our app, EXCEPT the splash pa
 * **`GET /my-stories/new`**
 * **`GET /user/:id(\\d+)`**
  
-# **Route /**
+# **`/`**
 This page displays a splash page, if not logged in. If logged then your feed displays.
 
 Route to page
@@ -18,8 +18,9 @@ Routes from splash page
 Routes from HOME page
 - **`POST /logout`**
 
+#
 
-# **Route /my-stories**
+# **`/my-stories`**
 This page displays a container that lets the logged-in user
 
 Route to page
@@ -30,7 +31,7 @@ Route from page
 - **`PUT /my-stories/:id(\\d+)/edit`**
 - **`DELETE /my-stories/:id(\\d+)`**
 
-# **Route /my-stories/new**
+# **`/my-stories/new`**
 This page is displaying the page where the user types in their story.
 
 Route to page
@@ -39,7 +40,7 @@ Route to page
 Route from page
 - **`POST /my-stories/new`**
 
-# **Route /user/:id**
+# **`/user/:id`**
 See the user profile.
 
 Route to page
