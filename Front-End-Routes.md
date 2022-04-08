@@ -51,9 +51,9 @@ Route from page IF OWN PROFILE
 - **`DELETE /my-stories/:id(\\d+)`**
 
 Route from page
-- GET /my-stories/:id(\\d+)`**
-- GET /user/:id`** --for a different user
-- GET /user/:id/followers`**
+- **`GET /my-stories/:id(\\d+)`**
+- **`GET /user/:id`** --for a different user
+- **`GET /user/:id/followers`**
 
 
 
