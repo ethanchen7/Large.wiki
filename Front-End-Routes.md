@@ -39,6 +39,23 @@ Route to page
 Route from page
 - POST /my-stories/new 
 
+# **Route /user/:id**
+See the user profile.
+
+Route to page
+- GET /user/:id
+
+Route from page IF OWN PROFILE
+- GET /my-stories/:id(\\d+)
+- PUT /my-stories/:id(\\d+)/edit
+- DELETE /my-stories/:id(\\d+)
+
+Route from page
+- GET /my-stories/:id(\\d+)
+- GET /user/:id --for a different user
+- GET /user/:id/followers
+
+
 
 
 
