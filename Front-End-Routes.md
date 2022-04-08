@@ -18,7 +18,14 @@ Routes from splash page
 Routes from HOME page
 - **`POST /logout`**
 
-#
+# **`/user/:id/:storyid`**
+- This is a single resource page for a single story.
+
+Route to page
+- **`GET /user/:id/:storyid`**
+
+Route from page
+- **``**
 
 # **`/my-stories`**
 This page displays a container that lets the logged-in user
