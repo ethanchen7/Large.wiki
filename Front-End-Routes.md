@@ -1,5 +1,5 @@
 # Sidebar
-A sidebar is going to be displayed in all pages of our app, EXCEPT the splash page.
+A sidebar is going to be displayed on all pages of our app, EXCEPT the splash page.
 * GET /
 * GET /my-stories
 * GET /my-stories/new
@@ -15,25 +15,25 @@ Routes from page
 POST /login  
 
 
-# **Route /new-story**
-This page displays a container that lets the logged-in user type their story with a title.
+# **Route /my-stories**
+This page displays a container that lets the logged-in user
 
 Route to page
-GET /new-story
+GET /my-stories
 
 Route from page
-POST /new-story
+GET /my-stories/:id(\\d+)
+PUT /my-stories/:id(\\d+)/edit
+DELETE /my-stories/:id(\\d+)
 
-# **Route /^@[\w-]{3,15}**
-This page is displaying a user profile.
+# **Route /my-stories/new**
+This page is displaying the page where the user types in their story.
 
 Route to page
-GET /^@[\w-]{3,15}
+GET /my-stories/new
 
 Route from page
-GET /^@[\w-]{3,15}/:storyId(\\d+)
-POST /^@[\w-]{3,15}/:storyId(\\d+) --making a comment
-
+POST /my-stories/new 
 
 
 
