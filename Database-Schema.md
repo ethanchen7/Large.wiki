@@ -54,3 +54,5 @@
 | text          | varchar(255)   | not null |
 | userId | integer   | fk, references (user.id) not null |
 | storyId          | integer   | fk, references (story.id) not null |
+
+![Medium Clone](https://user-images.githubusercontent.com/60331384/162791146-6a6c03f9-3ee2-48c2-8394-732eca441389.png)
