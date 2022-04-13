@@ -18,7 +18,7 @@ Routes from splash page
 Routes from HOME page
 - **`POST /logout`**
 
-# **`/user/:id/:storyid`**
+# **`/stories/:storyid`**
 - This is a single resource page for a single story.
 
 Route to page
