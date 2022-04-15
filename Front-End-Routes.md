@@ -1,12 +1,12 @@
 # Sidebar
 A sidebar is going to be displayed on all pages of our app, EXCEPT the splash page.
-* **`GET /`**
-* **`GET /my-stories`**
-* **`GET /my-stories/new`**
-* **`GET /user/:id(\\d+)`**
+* **`GET /`** (feed)
+* **`GET /my-stories/new`** (create a story)
+* **`GET /user/:id(\\d+)`** (user profile)
+* **`GET /thanks`** (thank you page)
  
 # **`/`**
-This page displays a splash page, if not logged in. If logged then your feed displays.
+This page displays a splash page, if not logged in. If logged in, then the feed displays.
 
 Route to page
 - **`GET /`**
@@ -22,21 +22,11 @@ Routes from HOME page
 - This is a single resource page for a single story.
 
 Route to page
-- **`GET /user/:id/:storyid`**
+- **`GET /stories/:storyid`**
 
 Route from page
-- **``**
-
-# **`/my-stories`**
-This page displays a container that lets the logged-in user
-
-Route to page
-- **`GET /my-stories`**
-
-Route from page
-- **`GET /my-stories/:id(\\d+)`**
-- **`PUT /my-stories/:id(\\d+)/edit`**
-- **`DELETE /my-stories/:id(\\d+)`**
+- **`POST /comment`**
+- **`POST /stories/:id(\\d+)/clap/new`**
 
 # **`/my-stories/new`**
 This page is displaying the page where the user types in their story.
