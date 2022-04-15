@@ -40,7 +40,7 @@
 | tagId          | integer   | fk, references (tag.id) not null |
 | userId | integer   | fk, references (user.id) not null |
 
-### **`clap`**
+### **`storyClap`**
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
