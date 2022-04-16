@@ -2,13 +2,14 @@
 
 ## Read
 
-- As a logged in user, display stories related to my favorited tags.
-- As a not-logged in user, display any recent stories.
+- As a logged in user, I can display stories by tags
+- When not logged in, I can not view any stories. Only the splash page.
 
 Acceptance Criteria:
-- The Story Feed should display stories relevant to the user (determined by relevant tags).
+- The main Story Feed should list new stories.
+- The Story Feed should have a toggle to display stories relevant to the user (determined by relevant tags).
 - The list of stories should be easy to read and tell apart from one another. (spacing, font, formatting)
-- Each story should include a link to that story's single resource page (/user/:storyname)
+- Each story should include a link to that story's single resource page (/stories/:storyId)
 
 ## Create
 
@@ -36,7 +37,7 @@ Acceptance Criteria:
 
 ## Delete
 
-- As a logged in user, I can delete my archives, drafts, and published stories, so that I can remove unwanted articles.
+- As a logged in user, I can delete my published stories, so that I can remove unwanted articles.
 
 Acceptance Criteria
 
@@ -49,7 +50,7 @@ Acceptance Criteria
 
 ## Read
 
-- As any user (logged in or not-logged in), I want to be able to see the number of claps on each story.
+- As a logged in user (not when not-logged in), I want to be able to see the number of claps on each story.
 
 Acceptance Criteria
 - There should be a clap icon on each story, with a number indicating the total claps to the right of the icon.
@@ -59,9 +60,9 @@ Acceptance Criteria
 - As a logged-in user, I want to be able to clap stories that I like, so that I can show my support and enthusiasm for this story.
 
 Acceptance Criteria
-- Each story has up to 50 claps per user. I should be able to clap 50 times.
-- Clap icon should turn black when clicked. 
-- There should be a +x amount of claps animation bubble that appears when clap is clicked.
+- Clap icon darkens when hovered
+- The clap count updates live with DOM manipulation
+- Clicking the clap icon sends a fetch to POST /clap
 
 # Comments
 
@@ -81,24 +82,6 @@ Acceptance Criteria
 Acceptance Criteria
 - At the top of the side window, there should be a textbox with a placeholder that says "What are your thoughts?". This textbox should allow me to post my comment.
 - When I submit my comment, it should show up at the top of the comments.
-
-## Update
-
-- As a logged in user, I should be to edit comments that belong to me on any story.
-
-Acceptance Criteria
-- In each of my comments, there should be a toggle that allows me to edit the comment.
-- Upon clicking the edit, a textbox should appear allowing me to make changes, and a button that allows me to "Cancel".
-- When submitting the changes, the comment should show the updated comment.
-
-## Delete 
-
-- As a logged in user, I should be able to delete comments that belong to me on any story.
-
-Acceptance Criteria
-- In each of my comments, there should be a toggle that allows me to delete the comment.
-- Upon clicking the delete comment, there should be a confirm delete option or cancel.
-- Upon clicking confirm comment, the comment should be deleted, and an alert notification should appear notifying me of successful deletion.
 
 # Tags
 
@@ -123,11 +106,9 @@ Acceptance Criteria
 ## Read 
 
 - As any user, I can see how many followers someone has. 
-- As any user, I can see which users follow any user.
 
 Acceptance Criteria
 - When I click on any story, I should be able to see the user, along with the number of followers they have.
-- When I click on the number of followers, I should be able to see who follows them.
 
 ## Create
 
