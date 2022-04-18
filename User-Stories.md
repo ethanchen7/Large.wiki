@@ -19,38 +19,13 @@ Acceptance Criteria:
 
 - There should be a button ("write") in the nav side-bar to (https://medium.com/new-story)
 - Story should contain title, body.
-- Stories can be saved as drafts if not published.
 - Upon submission, should redirect to the published story.
-
-## Update
-
-- As a logged in user, I can edit my own stories, so that I can make changes to my posts as desired.
-- As a logged in user, I can archive my own stories, so that I can un-publicize my posts but save them in my archives.
-- As a logged in user, I can edit my own drafts, so that I can make changes to my drafts.
-
-Acceptance Criteria:
-
-- There should be a drop down menu under each draft/archive/published story with an option that allows me to edit. 
-- There should be a drop down menu under each draft/archive/published story with an option that allows me to archive. 
-- When the edit button is pressed, it should take us to the publishing/edit page with prepopulated story data.
-- Validators are max length of _ , image should be a max size of _, title should be a max length of _.
-
-## Delete
-
-- As a logged in user, I can delete my published stories, so that I can remove unwanted articles.
-
-Acceptance Criteria
-
-- There should be a drop down menu under each draft/archive/published story with an option that allows me to delete.
-- Perform a check to ensure that the user is deleting their own story.
-- After clicking delete, perform a check to confirm if they would like to delete or cancel.
-- Upon successful deletion, notify the user with a fixed banner that times out after 5 seconds.
 
 # Claps
 
 ## Read
 
-- As a logged in user (not when not-logged in), I want to be able to see the number of claps on each story.
+- As a logged in user, I want to be able to see the number of claps on each story.
 
 Acceptance Criteria
 - There should be a clap icon on each story, with a number indicating the total claps to the right of the icon.
@@ -60,7 +35,7 @@ Acceptance Criteria
 - As a logged-in user, I want to be able to clap stories that I like, so that I can show my support and enthusiasm for this story.
 
 Acceptance Criteria
-- Clap icon darkens when hovered
+- Clap icon outline darkens when hovered
 - The clap count updates live with DOM manipulation
 - Clicking the clap icon sends a fetch to POST /clap
 
@@ -80,7 +55,8 @@ Acceptance Criteria
 - As a logged in user, I want to be able to create comments on any story.
 
 Acceptance Criteria
-- At the top of the side window, there should be a textbox with a placeholder that says "What are your thoughts?". This textbox should allow me to post my comment.
+- At the top of the side window, there should be a textbox with a placeholder that says "What are your thoughts?". 
+- Clicking into this textbox should allow me to post my comment.
 - When I submit my comment, it should show up at the top of the comments.
 
 # Tags
@@ -91,7 +67,6 @@ Acceptance Criteria
 
 Acceptance Criteria
 - Before you click the story, the tag should be shown in the story container under the preview.
-
 
 ## Create
 
